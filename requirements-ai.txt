@@ -1,0 +1,3 @@
+# Optional: these packages are not needed to run the citizen/report dashboard.
+# Install with Python 3.11 for best Windows compatibility.
+ultralytics>=8.3,<9
